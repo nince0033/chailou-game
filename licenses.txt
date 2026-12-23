@@ -2,6 +2,7 @@ Data
 - Shibuya buildings: 出典：国土交通省 Project PLATEAU https://www.mlit.go.jp/plateau/ （加工して作成）
 - Manhattan buildings: City of New York, NYC Open Data https://opendata.cityofnewyork.us/ (processed)
 - Roads: © OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright
+  The map file city/shibuya.bin contains data derived from OpenStreetMap and is made available under ODbL 1.0.
 
 ===== Three.js =====
 The MIT License
